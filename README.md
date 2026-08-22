@@ -21,6 +21,8 @@ trapped inside one application's tree.
 | `standards/templates/` | Role-gate / decision-memo templates. |
 | `reference-guide/` | A small **redirect page** to the canonical guide. The rendered **ASDLC Reference Guide** now lives at `docs/index.html`, published via **GitHub Pages** (see [Reference guide hosting](#reference-guide-hosting)). |
 | `docs/` | GitHub Pages source. `docs/index.html` is the hosted **ASDLC Reference Guide**; `docs/.nojekyll` disables Jekyll so the page is served verbatim. |
+| `CLAUDE.md` | The **operating contract** for any agent or session working in this repo: where truth lives, the workspace quarantine, authoring conventions, change authority, git hygiene. Read it first. |
+| `workspace/` | The author's working area — `inbox.md` (raw capture), `ideas/`, `processes/`, `notes/`, `decisions/` (ADR-lite log). **Not part of the consumed standard**: products never read it, and nothing in it is normative. Material reaches the standard only by deliberate promotion (`workspace/README.md` §3). |
 
 ## How a product consumes the standard
 Pinned **git submodule**, in-tree, read-only — so agents and CI read the method directly, at an explicit
@@ -35,6 +37,18 @@ git add .gitmodules standards/agentic-sdlc && git commit -m "chore: pin agentic-
 The product's `CLAUDE.md` "where truth lives" table points method rows at `standards/agentic-sdlc/…`; the
 product keeps only its **concrete** instances (its data model, its content packs, its actual guardrail hooks,
 its release config).
+
+## Workspace vs. standard (read this before adding anything)
+Two trees with opposite rules live in this repo:
+
+- **The standard** — `sdlc/`, `standards/`, `agents/`, `charters/`, `docs/`. Product-agnostic, tagged,
+  vendored read-only into every consuming product. Changes here are versioned and changelogged.
+- **The workspace** — `workspace/`. The author's ideas, drafts, notes and decision log. Non-normative,
+  never cited as authority, never read by a product.
+
+Material crosses from workspace to standard only by **promotion**: a product-agnostic rewrite into a
+named home, an index and changelog update, a `workspace/decisions/` record, and a version bump. The
+reasoning is recorded in `workspace/decisions/001-quarantine-workspace-from-standard.md`.
 
 ## Reference guide hosting
 The **ASDLC Reference Guide** is a single, self-contained, theme-aware HTML page hosted via **GitHub Pages**
