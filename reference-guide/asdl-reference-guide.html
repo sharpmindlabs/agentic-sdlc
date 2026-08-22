@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASDLC Reference Guide — moved</title>
+<style>
+  :root{ --bg:#FFFFFF; --fg:#232838; --muted:#5B6B8C; --accent:#5B6B8C; --card:#F0F2F6; --border:#D3D9E4; }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){ --bg:#161A22; --fg:#E6E9F0; --muted:#93A5C8; --accent:#93A5C8; --card:#1E2430; --border:#2C3444; }
+  }
+  :root[data-theme="dark"]{ --bg:#161A22; --fg:#E6E9F0; --muted:#93A5C8; --accent:#93A5C8; --card:#1E2430; --border:#2C3444; }
+  html,body{ margin:0; padding:0; background:var(--bg); color:var(--fg);
+    font-family:'Segoe UI', system-ui, -apple-system, Arial, sans-serif; line-height:1.55; }
+  main{ max-width:640px; margin:0 auto; padding:64px 24px; }
+  h1{ font-size:1.6rem; font-weight:600; margin:0 0 16px; }
+  p{ margin:0 0 16px; }
+  a{ color:var(--accent); font-weight:600; }
+  .card{ background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px 22px; }
+  code{ background:var(--card); border:1px solid var(--border); border-radius:6px; padding:1px 6px; font-size:0.9em; }
+  .muted{ color:var(--muted); font-size:0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The ASDLC Reference Guide has moved</h1>
+  <div class="card">
+    <p>The canonical, hosted copy of the guide now lives at <a href="../docs/index.html"><code>docs/index.html</code></a>,
+    published via <strong>GitHub Pages</strong> from this repository's <code>docs/</code> directory.</p>
+    <p>Once Pages is enabled, the guide is served at a URL of the form
+    <a href="https://sharpmindlabs.github.io/agentic-sdlc/">https://sharpmindlabs.github.io/agentic-sdlc/</a>
+    (placeholder — confirm after enabling).</p>
+    <p class="muted">This file is kept only as a redirect so old links do not break; edit
+    <code>docs/index.html</code> — it is the single source. See the repository <code>README.md</code> for
+    the one-time Pages setup step.</p>
+  </div>
+</main>
+</body>
+</html>
